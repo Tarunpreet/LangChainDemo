@@ -65,10 +65,6 @@ chain = agent_executor
 
 
 def main():
-    # Confirmation that your specific model is being used
-    print(f"Using model: {llm.model_name} on Vertex AI")
-    print(f"Using tools: {[tool.name for tool in tools]}")
-
     try:
         # The AgentExecutor expects the input in a dictionary format
         result = chain.invoke(
